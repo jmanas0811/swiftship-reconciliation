@@ -4,20 +4,18 @@
 **Live Dashboard:** https://swiftship-reconciliation-rh5v8ndlsb9p9s3gthyv4c.streamlit.app/
 
 ## 1. Where the Money Is Going
-Right now, SwiftShip's order list, carrier tracking updates, and billing ledger do not automatically check each other. Because of that gap, our December batch shows **$23393.11 at risk across 58 active orders** (in line with your estimated $18,000 monthly loss).
-
-Here is the breakdown calculated directly from your records:
+Right now, SwiftShip's order list, carrier tracking updates, and billing ledger do not automatically check each other. Because of that gap, our December batch shows **$22,017.11 at risk across 57 active orders** (in line with your estimated $18,000 monthly loss).
 
 | Problem Type | Count | Money at Risk |
 | --- | --- | --- |
-| Late deliveries (SLA breaches) | 16 orders (28.1%) | $11,816.43 |
-| Billing overcharges (rate errors, duplicates, cancelled orders) | 16 invoices | $7,958.28 |
+| Late deliveries (SLA breaches) | 16 orders (28.1%) | $10,886.43 |
+| Billing overcharges (rate errors, duplicates, cancelled orders) | 16 invoices | $7,512.28 |
 | Missing or conflicting records | 7 records | $1,908.40 |
 | Shipments stuck >48 hours with no update | 5 shipments | $1,710.00 |
-| **Total** | **44 issues** | **$23,393.11** |
+| **Total** | **44 issues** | **$22,017.11** |
 
-- **Enterprise vs. Standard late deliveries:** 13 of the 16 late orders are **Enterprise** accounts totaling **10,551.90**,while3are**Standard**accountstotaling**334.53**. Fixing Enterprise delays is the fastest way to protect revenue and customer trust.
-- **Exposure by carrier:** **DHL Express** (9,658.73across20issues)and**XPOLogistics**(7,074.60 across 12 issues) account for over three-quarters of the total loss, followed by **BlueDart B2B** (5,025.25across11issues)and**FedExFreight**(258.53 for 1 issue).
+- **Enterprise vs. Standard late deliveries:** 13 of the 16 late orders are **Enterprise** accounts totaling **$10,551.90**, while 3 are **Standard** accounts totaling **$334.53**. Fixing Enterprise delays is the fastest way to protect revenue and customer trust.
+- **Exposure by carrier:** **DHL Express** ($9,658.73 across 20 issues) and **XPO Logistics** ($7,074.60 across 12 issues) account for over three-quarters of the total loss, followed by **BlueDart B2B** ($5,025.25 across 11 issues) and **FedEx Freight** ($258.53 for 1 issue).
 
 ### Top 3 Fixes Ranked by Value
 1. **Prevent Enterprise late deliveries ($10,886.43):** Trigger an alert 24 hours before a shipment misses its promised window so ops can follow up or reroute with the carrier before penalties apply.
@@ -27,7 +25,7 @@ Here is the breakdown calculated directly from your records:
 ## 2. Day 1 and the Next 30 Days
 
 **What works today (Day 1):**
-- Cleans up messy order, tracking, and billing files automatically (different date formats and currencies are standardized to USD).
+- Cleans up messy order, tracking, and billing files automatically (different date formats, currencies, and renamed ERP columns are standardized to USD).
 - Running the same file twice never creates duplicate records.
 - Unreadable rows are safely parked in a **Quarantine** list with the exact reason why they failed—currently **8 pending records**—instead of being silently dropped.
 - One-screen live dashboard showing money at risk, filters by carrier/tier/issue type, side-by-side record checks, and action buttons (**Approve Dispute**, **Mark Resolved**, **Escalate**) saved to an audit log.
@@ -56,5 +54,3 @@ Here is the breakdown calculated directly from your records:
 - **Quarantine backlog:** Keep unreadable records pending at the end of each business day **under 5** (down from 8 today).
 - **Carrier dispute turnaround:** Submit disputes within 2 business days and recover carrier credits within **15 business days**.
 - **Stalled shipments (>48h silent):** Follow up on **100%** of flagged shipments the same business day.
-
-
